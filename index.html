@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Esben × Jytte Kanban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Esben × Jytte Kanban</h1>
+      <p class="subtitle">Live snapshot of what Jytte is doing for Esben.</p>
+    </div>
+    <div class="meta">
+      <span id="last-updated">Loading
+
+
+</span>
+      <button id="refresh">↻ Refresh</button>
+    </div>
+  </header>
+
+  <main id="board" aria-live="polite" aria-busy="true"></main>
+
+  <template id="column-template">
+    <section class="column">
+      <header>
+        <h2></h2>
+        <span class="count"></span>
+      </header>
+      <div class="cards"></div>
+    </section>
+  </template>
+
+  <template id="card-template">
+    <article class="card">
+      <div class="card-head">
+        <h3></h3>
+        <span class="priority"></span>
+      </div>
+      <p class="details"></p>
+      <div class="card-footer">
+        <span class="owner"></span>
+        <span class="timestamp"></span>
+      </div>
+      <div class="tags"></div>
+    </article>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

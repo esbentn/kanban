@@ -1,0 +1,74 @@
+{
+  "updatedAt": "2026-02-10T22:30:00Z",
+  "columns": [
+    {
+      "key": "backlog",
+      "title": "Backlog",
+      "cards": [
+        {
+          "id": "task-kanban-enhancements",
+          "title": "Add automation for recurring tasks",
+          "details": "Brainstorm how Jytte can auto-track daily/weekly routines on the board.",
+          "owner": "Jytte",
+          "priority": "medium",
+          "tags": ["automation", "ideas"],
+          "updated": "2026-02-10T22:20:00Z"
+        }
+      ]
+    },
+    {
+      "key": "in-progress",
+      "title": "In Progress",
+      "cards": [
+        {
+          "id": "task-kanban-board",
+          "title": "Build public kanban board",
+          "details": "Create static GitHub Pages site that tracks everything Jytte does.",
+          "owner": "Jytte",
+          "priority": "high",
+          "tags": ["setup", "github"],
+          "updated": "2026-02-10T22:25:00Z"
+        }
+      ]
+    },
+    {
+      "key": "blocked",
+      "title": "Blocked",
+      "cards": [
+        {
+          "id": "task-camera-access",
+          "title": "Enable camera access",
+          "details": "Need macOS permission so Jytte can take photos on request.",
+          "owner": "Esben",
+          "priority": "low",
+          "tags": ["permissions"],
+          "updated": "2026-02-10T22:18:00Z"
+        }
+      ]
+    },
+    {
+      "key": "done",
+      "title": "Done",
+      "cards": [
+        {
+          "id": "task-identity-setup",
+          "title": "Establish identity + user context",
+          "details": "Captured Esben\u2019s basics, set Jytte name, prepped workspace.",
+          "owner": "Jytte",
+          "priority": "normal",
+          "tags": ["onboarding"],
+          "updated": "2026-02-10T22:15:00Z"
+        },
+        {
+          "id": "task-telegram-setup",
+          "title": "Link Telegram bot",
+          "details": "Configured bot token, paired Esben for direct messaging.",
+          "owner": "Jytte",
+          "priority": "normal",
+          "tags": ["communications"],
+          "updated": "2026-02-10T22:40:00Z"
+        }
+      ]
+    }
+  ]
+}
